@@ -30,6 +30,11 @@ updates:
       # would let code use APIs the runtime lacks. Lift this when the runtime moves.
       - dependency-name: '@types/node'
         versions: ['>=23.0.0']
+      # prettier-plugin-svelte 4.2 moves inline element content onto its own
+      # lines across 226 files, which adds whitespace inside spans and buttons
+      # (visible text changes). Hold 4.1.x until that is reviewed on its own.
+      - dependency-name: prettier-plugin-svelte
+        versions: ['>=4.2.0']
   - package-ecosystem: github-actions
     directory: /
     schedule:

@@ -75,7 +75,7 @@ export default defineConfig({
         `touch ${BUILD_MARKER} && ` +
         `DATABASE_URL=file:${TEST_DB_PATH} node ./scripts/migrate.mjs && ` +
         `DATABASE_URL=file:${TEST_DB_PATH} node ./scripts/seed-test-data.mjs && ` +
-        `DATABASE_URL=file:${TEST_DB_PATH} AUTH_MODE=direct AUTH_SECRET=e2e-only-not-secret WEATHER_FEEDS=off ENABLE_DEV_ROUTES=1 E2E_DEGREE_DAY_FIXTURE=1 E2E_SOIL_FIXTURE=1 E2E_NAIP_FIXTURE=1 E2E_TERRAIN_FIXTURE=1 E2E_CLAUDE_FIXTURE=1 PLUGINS_DIR=${PLUGINS_DIR} ${STRIPE_E2E_ENV} ${VAULT_ENV} pnpm exec vite preview --host 0.0.0.0 --port ${PORT} --strictPort`,
+        `DATABASE_URL=file:${TEST_DB_PATH} AUTH_MODE=direct AUTH_SECRET=e2e-only-not-secret WEATHER_FEEDS=off ENABLE_DEV_ROUTES=1 E2E_DEGREE_DAY_FIXTURE=1 E2E_SOIL_FIXTURE=1 E2E_NAIP_FIXTURE=1 E2E_TERRAIN_FIXTURE=1 E2E_CLAUDE_FIXTURE=1 PLUGINS_DIR=${PLUGINS_DIR} ${STRIPE_E2E_ENV} ${VAULT_ENV} pnpm exec vite preview --host 0.0.0.0 --port ${PORT} --strictPort --bypass-lock`,
       port: PORT,
       reuseExistingServer: !process.env.CI,
       timeout: 300_000
@@ -90,7 +90,7 @@ export default defineConfig({
         `DATABASE_URL=file:${MAGIC_DB_PATH} node ./scripts/seed-test-data.mjs && ` +
         `DATABASE_URL=file:${MAGIC_DB_PATH} AUTH_MODE=magic-link AUTH_SECRET=e2e-only-not-secret WEATHER_FEEDS=off EMAIL_TRANSPORT=memory SMS_TRANSPORT=memory E2E_OUTBOX=1 ` +
         `ORIGIN=http://localhost:${MAGIC_PORT} PLUGINS_DIR=${PLUGINS_DIR} CROPCARD_LOCALES=en,es ${MAGIC_VAULT_ENV} ` +
-        `pnpm exec vite preview --host 0.0.0.0 --port ${MAGIC_PORT} --strictPort`,
+        `pnpm exec vite preview --host 0.0.0.0 --port ${MAGIC_PORT} --strictPort --bypass-lock`,
       port: MAGIC_PORT,
       reuseExistingServer: !process.env.CI,
       timeout: 300_000

@@ -544,6 +544,27 @@
       "hash": "sha256:ae64815f1d069be817989e7e2251ea2cba0f2ac81ffaf07dee0b12da09887981",
       "checkedOn": "2026-10-08"
     },
+    "https://extension.rutgers.edu/sites/default/files/2026-09/celery.pdf": {
+      "status": 200,
+      "lastModified": "Tue, 22 Sep 2026 16:17:27 GMT",
+      "etag": "\"6ab2aa17-22eccb\"",
+      "hash": "sha256:6d2708f8860b0649feb27f53817cb7b056f9c6a6c92e6a8cab5dc88239359ed0",
+      "checkedOn": "2026-12-01"
+    },
+    "https://extension.rutgers.edu/sites/default/files/2026-09/greens-mustard-turnip.pdf": {
+      "status": 200,
+      "lastModified": "Tue, 22 Sep 2026 16:16:59 GMT",
+      "etag": "\"6ab2a9fb-236028\"",
+      "hash": "sha256:34905ca676fd5cb784f84c6224c6ed989b74c0fee07c4efbc45e0bd46d379821",
+      "checkedOn": "2026-12-01"
+    },
+    "https://extension.rutgers.edu/sites/default/files/2026-09/lettuce-endive-escarole.pdf": {
+      "status": 200,
+      "lastModified": "Tue, 22 Sep 2026 16:17:03 GMT",
+      "etag": "\"6ab2a9ff-2436bc\"",
+      "hash": "sha256:3bb87cbb7b4757e75f81cfe1b1a8a70a886b997b9cb719ed81ae413e0fc365cd",
+      "checkedOn": "2026-12-01"
+    },
     "https://extension.sdstate.edu/sites/default/files/2021-08/P-00205-04.pdf": {
       "status": 200,
       "lastModified": "Tue, 19 Aug 2025 15:31:53 GMT",
@@ -995,39 +1016,11 @@
       "hash": "sha256:69aed516d0ae6508b84409fa243129fcd9ccf87150b8ec9592d49c4878465dd1",
       "checkedOn": "2026-10-08"
     },
-    "https://ndsu.edu/agriculture/sites/default/files/2024-05/h61.pdf": {
-      "status": 200,
-      "lastModified": "Thu, 16 May 2024 18:01:16 GMT",
-      "etag": "\"d2d1a-61896057857d5\"",
-      "hash": "sha256:baf1517a8597e10177d0e9e29aa27df69b0a1b856cc3476d76ee756502c7a481",
-      "checkedOn": "2026-10-08"
-    },
     "https://njaes.rutgers.edu/fs1372/": {
       "status": 200,
       "lastModified": null,
       "etag": null,
       "hash": "sha256:a277a9252b795fa9448ede3b752e5b1505bce834e5515ad160710250cc89bc95",
-      "checkedOn": "2026-10-08"
-    },
-    "https://njaes.rutgers.edu/pubs/commercial-veg-rec/celery.pdf": {
-      "status": 200,
-      "lastModified": "Thu, 23 Apr 2026 15:18:12 GMT",
-      "etag": "\"1229be6634d3dc1:0\"",
-      "hash": "sha256:6d2708f8860b0649feb27f53817cb7b056f9c6a6c92e6a8cab5dc88239359ed0",
-      "checkedOn": "2026-10-08"
-    },
-    "https://njaes.rutgers.edu/pubs/commercial-veg-rec/greens-mustard-turnip.pdf": {
-      "status": 200,
-      "lastModified": "Thu, 23 Apr 2026 15:31:54 GMT",
-      "etag": "\"a6b8b25036d3dc1:0\"",
-      "hash": "sha256:34905ca676fd5cb784f84c6224c6ed989b74c0fee07c4efbc45e0bd46d379821",
-      "checkedOn": "2026-10-08"
-    },
-    "https://njaes.rutgers.edu/pubs/commercial-veg-rec/lettuce-endive-escarole.pdf": {
-      "status": 200,
-      "lastModified": "Thu, 23 Apr 2026 15:35:24 GMT",
-      "etag": "\"1e358ecd36d3dc1:0\"",
-      "hash": "sha256:3bb87cbb7b4757e75f81cfe1b1a8a70a886b997b9cb719ed81ae413e0fc365cd",
       "checkedOn": "2026-10-08"
     },
     "https://nygpadmin.cce.cornell.edu/pdf/newsletter_update/pdf703_pdf.pdf": {
@@ -1225,6 +1218,13 @@
       "hash": "sha256:0a79dc71076343b4b635bffb1f50a30abde035dccc31dc5c758d6aaa5ee780b7",
       "checkedOn": "2026-10-08"
     },
+    "https://www.ndsu.edu/agriculture/sites/default/files/2024-05/h61.pdf": {
+      "status": 200,
+      "lastModified": "Thu, 16 May 2024 18:01:16 GMT",
+      "etag": "\"d2d1a-61896057857d5\"",
+      "hash": "sha256:baf1517a8597e10177d0e9e29aa27df69b0a1b856cc3476d76ee756502c7a481",
+      "checkedOn": "2026-12-01"
+    },
     "https://www.pubs.ext.vt.edu/426/426-331/426-331.html": {
       "status": 200,
       "lastModified": "Thu, 08 Oct 2026 18:41:42 GMT",
@@ -1262,13 +1262,6 @@
       "lastModified": "Thu, 08 Oct 2026 18:39:47 GMT",
       "etag": "\"19573-65d588e5f63a1-gzip\"",
       "hash": "sha256:5cf1afb184b5717b2a7a36c9b9e14012043dc462adb335dfec10e472a34dd3d5",
-      "checkedOn": "2026-10-08"
-    },
-    "https://www.pubs.ext.vt.edu/426/426-420/426-420.html": {
-      "status": 200,
-      "lastModified": "Thu, 08 Oct 2026 18:41:43 GMT",
-      "etag": "\"1c626-65d58954f2c57-gzip\"",
-      "hash": "sha256:d81d050d7bff83e81d35f68e20d8e75451a41b0f0a8736d39d555f3235740b35",
       "checkedOn": "2026-10-08"
     },
     "https://www.pubs.ext.vt.edu/426/426-422/426-422.html": {
@@ -1320,6 +1313,13 @@
       "etag": "\"8b9a92-60c42180acdc0\"",
       "hash": "sha256:62c70ef79630b5a1fa75e23f77c0e68776eb616aa18c26b7846b043471ed8d6d",
       "checkedOn": "2026-10-08"
+    },
+    "https://www.pubs.ext.vt.edu/content/dam/pubs_ext_vt_edu/426/426-420/426-420.pdf": {
+      "status": 200,
+      "lastModified": "Wed, 20 Nov 2024 19:25:50 GMT",
+      "etag": "\"37be62-6275d1e0eeb80\"",
+      "hash": "sha256:7c6f11a94eb894fc55c8c7da968678f6771b51e57c99025053cc9d42a8de4b63",
+      "checkedOn": "2026-12-01"
     },
     "https://www.pubs.ext.vt.edu/content/dam/pubs_ext_vt_edu/456/456-016/ENTO-633-E.pdf": {
       "status": 200,

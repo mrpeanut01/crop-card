@@ -11,9 +11,9 @@
     "metarHourlyPrecipGroup": {
       "url": "https://www.icams-portal.gov/resources/ofcm/fmh/FMH1/fmh1_2019.pdf",
       "publisher": "Office of the Federal Coordinator for Meteorology, Federal Meteorological Handbook No. 1, Surface Weather Observations and Reports (2019)",
-      "date": "2026-09-29",
-      "quote": "The hourly precipitation amount is coded in the format Prrrr, where P is the group indicator and rrrr is the water equivalent of all precipitation that has occurred since the last METAR. The amount is coded in hundredths of an inch. ... P0000 would indicate that less than 1/100 of an inch of precipitation fell in the past hour. ... The group is omitted if no precipitation occurred since the last METAR.",
-      "note": "Wording from a web search excerpt on 2026-09-29 that summarised FMH-1 and the NWS METAR decode key (https://www.weather.gov/media/wrh/mesowest/metar_decode_key.pdf). This environment could not open either file, so check the wording against FMH-1 section 12.7 before launch. CropCard counts P0000 (a trace) as 0 and, for an automated station (AO1 or AO2), a routine report with no P group as 0."
+      "date": "2026-12-01",
+      "quote": "At designated automated stations, the hourly precipitation amount shall be coded in the format, Prrrr, where P is the group indicator and rrrr is the water equivalent of all precipitation that has occurred since the last METAR (see paragraph 12.7.2.a(1)). The amount shall be coded in hundredths of an inch. ... P0000 would indicate that less than 1/100 of an inch of precipitation fell in the past hour. The group shall be omitted if no precipitation occurred since the last METAR.",
+      "note": "Re-quoted 2026-12-01 (#883) word for word from FMH-1 (2019) section 12.7.2.a(3)(a), printed page 12-15, after the earlier wording (from a search excerpt) stopped matching. The meaning is unchanged. CropCard counts P0000 (a trace) as 0 and, for an automated station (AO1 or AO2), a routine report with no P group as 0."
     },
     "metarPrecipSensorOut": {
       "url": "https://www.faa.gov/documentLibrary/media/Notice/N_JO_7900.12.pdf",

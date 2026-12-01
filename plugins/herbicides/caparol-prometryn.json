@@ -1,7 +1,7 @@
 {
   "pluginId": "caparol-prometryn",
   "type": "herbicide",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "complianceFlags": {"omriListed": false, "certifiedOrganicAllowed": false, "notes": "No NOP listing on the OMRI Products List (searched 2026-09-25: 'Caparol'; 'prometryn'). Conventional synthetic herbicide; label carries no organic-production statement."},
   "defaultUnit": "fl-oz",
   "formulation": "L",
@@ -22,7 +22,7 @@
   "applicationTiming": "PRE",
   "requiresAMS": false,
   "deconRequired": false,
-  "epaRegistrationNumber": "100-620",
+  "epaRegistrationNumber": "5481-698",
   "reEntryIntervalHours": 48,
-  "notes": "Syngenta Group 5 PSII triazine PRE for cotton, celery, dill, parsley, fennel, pigeon pea."
+  "notes": "AMVAC (registration transferred from Syngenta 2026-11-30) Group 5 PSII triazine PRE for cotton, celery, dill, parsley, fennel, pigeon pea."
 }

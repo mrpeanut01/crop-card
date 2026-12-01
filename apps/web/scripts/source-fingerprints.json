@@ -1451,6 +1451,636 @@
       "etag": "\"1791485878-gzip\"",
       "hash": "sha256:56fb2585573d446539895523d72276c723884be8edf14b398fda5d80704010a2",
       "checkedOn": "2026-10-08"
+    },
+    "https://ccfruitandnuts.ucanr.edu/sites/default/files/2020-09/335846.pdf": {
+      "status": 200,
+      "lastModified": "Mon, 17 Feb 2025 05:27:44 GMT",
+      "etag": "\"67b2c8d0-cdcd9\"",
+      "hash": "sha256:afc0cadcc36448b97eb9b4db3a4b651cfcac64a77b4ff5e09e1bd073bc04bf15",
+      "checkedOn": "2026-12-01"
+    },
+    "https://content.ces.ncsu.edu/harvesting-and-preserving-herbs-for-the-home-gardener": {
+      "status": 200,
+      "lastModified": null,
+      "etag": null,
+      "hash": "sha256:47c9e7db0b7b33b97ad3a225d1a4d8a89ce4d27f55be954fa1a9e066b09c8cc8",
+      "checkedOn": "2026-12-01"
+    },
+    "https://extension.arizona.edu/sites/extension.arizona.edu/files/attachment/HerbCareReference_0.pdf": {
+      "status": 200,
+      "lastModified": "Thu, 03 Oct 2024 05:33:26 GMT",
+      "etag": "\"66fe2ca6-2696a\"",
+      "hash": "sha256:f6aff5b11f3920e0fca405c0c3644e2d51afb0e70403ddd9e7053571bc2fbcb8",
+      "checkedOn": "2026-12-01"
+    },
+    "https://extension.illinois.edu/blogs/flowers-fruits-and-frass/2025-04-04-plant-year-picks-your-garden": {
+      "status": 200,
+      "lastModified": "Tue, 01 Dec 2026 18:53:46 GMT",
+      "etag": "\"1796151226-gzip\"",
+      "hash": "sha256:b668e615297a381c4f0ec9f13877c40ee480e5fdf4654cb1a150ee6a3bde030e",
+      "checkedOn": "2026-12-01"
+    },
+    "https://extension.illinois.edu/herbs/basil": {
+      "status": 200,
+      "lastModified": "Tue, 01 Dec 2026 18:42:51 GMT",
+      "etag": "\"1796150571-gzip\"",
+      "hash": "sha256:e6951cd9476bc270af858e29d118c423d59277ae7731b6057d65b40c520d695e",
+      "checkedOn": "2026-12-01"
+    },
+    "https://extension.illinois.edu/herbs/catnip": {
+      "status": 200,
+      "lastModified": "Tue, 01 Dec 2026 18:48:56 GMT",
+      "etag": "\"1796150936-gzip\"",
+      "hash": "sha256:e5f35098909667b2ef21e81ce71fee12438a4eac1ec8fe802404a51b050b7c41",
+      "checkedOn": "2026-12-01"
+    },
+    "https://extension.illinois.edu/herbs/chervil": {
+      "status": 200,
+      "lastModified": "Tue, 01 Dec 2026 18:41:35 GMT",
+      "etag": "\"1796150495-gzip\"",
+      "hash": "sha256:e7ac87044d1f1604b69c887f59e97ddc9cc18bb7cbca0a7b9238f966e40c0a62",
+      "checkedOn": "2026-12-01"
+    },
+    "https://extension.illinois.edu/herbs/chives": {
+      "status": 200,
+      "lastModified": "Tue, 01 Dec 2026 18:53:22 GMT",
+      "etag": "\"1796151202-gzip\"",
+      "hash": "sha256:ed8f34e60ccf44d6c1de7a9c7900568a8bd6aa159f115916206ea7e8c9860cb3",
+      "checkedOn": "2026-12-01"
+    },
+    "https://extension.illinois.edu/herbs/cilantro": {
+      "status": 200,
+      "lastModified": "Tue, 01 Dec 2026 18:54:28 GMT",
+      "etag": "\"1796151268-gzip\"",
+      "hash": "sha256:517718dd26a87ad570fb73dab29462dec5a38525869fd62ee05f837d5eedccb0",
+      "checkedOn": "2026-12-01"
+    },
+    "https://extension.illinois.edu/herbs/dill": {
+      "status": 200,
+      "lastModified": "Tue, 01 Dec 2026 18:53:24 GMT",
+      "etag": "\"1796151204-gzip\"",
+      "hash": "sha256:18ed62e6d8c6ff31afb0003c052280f7396152f261ab5c88adc9beecc914d01c",
+      "checkedOn": "2026-12-01"
+    },
+    "https://extension.illinois.edu/herbs/fennel": {
+      "status": 200,
+      "lastModified": "Tue, 01 Dec 2026 18:42:19 GMT",
+      "etag": "\"1796150539-gzip\"",
+      "hash": "sha256:b575e24783b99f79478bf878ac100d8bfab14fba798e5ba1088377effe5c9915",
+      "checkedOn": "2026-12-01"
+    },
+    "https://extension.illinois.edu/herbs/lavender": {
+      "status": 200,
+      "lastModified": "Tue, 01 Dec 2026 18:53:47 GMT",
+      "etag": "\"1796151227-gzip\"",
+      "hash": "sha256:9183d0172cdad6147045fae102021a7ae2339acfb7def13810ad5e52f068965e",
+      "checkedOn": "2026-12-01"
+    },
+    "https://extension.illinois.edu/herbs/lemon-balm": {
+      "status": 200,
+      "lastModified": "Tue, 01 Dec 2026 18:54:22 GMT",
+      "etag": "\"1796151262-gzip\"",
+      "hash": "sha256:1a3a124c97232d27fd2ec7fd304e2d675d36bc942216e55e2b8175f16cb8396a",
+      "checkedOn": "2026-12-01"
+    },
+    "https://extension.illinois.edu/herbs/lemon-verbena": {
+      "status": 200,
+      "lastModified": "Tue, 01 Dec 2026 18:41:38 GMT",
+      "etag": "\"1796150498-gzip\"",
+      "hash": "sha256:3dd8210fd9dea9e588344debb4023bbec53e7d937b5442f7ca64ec7b00b71c12",
+      "checkedOn": "2026-12-01"
+    },
+    "https://extension.illinois.edu/herbs/lovage": {
+      "status": 200,
+      "lastModified": "Tue, 01 Dec 2026 18:53:56 GMT",
+      "etag": "\"1796151236-gzip\"",
+      "hash": "sha256:e90ad537b3edc3533b0eb5eb42668ba0cc40e457b1547bf0fc58297db39f8cbf",
+      "checkedOn": "2026-12-01"
+    },
+    "https://extension.illinois.edu/herbs/marjoram-sweet": {
+      "status": 200,
+      "lastModified": "Tue, 01 Dec 2026 18:53:48 GMT",
+      "etag": "\"1796151228-gzip\"",
+      "hash": "sha256:4277d392ae6779b23d2301dd43823258d34ccd011259ee9004449a46e19f9ac4",
+      "checkedOn": "2026-12-01"
+    },
+    "https://extension.illinois.edu/herbs/mint": {
+      "status": 200,
+      "lastModified": "Tue, 01 Dec 2026 18:53:28 GMT",
+      "etag": "\"1796151208-gzip\"",
+      "hash": "sha256:4b3a64d26031f40faf9cd96227897d135baa751218b8339703cae8de1e294e61",
+      "checkedOn": "2026-12-01"
+    },
+    "https://extension.illinois.edu/herbs/nasturtium": {
+      "status": 200,
+      "lastModified": "Tue, 01 Dec 2026 18:53:29 GMT",
+      "etag": "\"1796151209-gzip\"",
+      "hash": "sha256:359cb5d5af49cf36418b6a3590c52311518b95dbb73208c83f4add49fd9fcb9f",
+      "checkedOn": "2026-12-01"
+    },
+    "https://extension.illinois.edu/herbs/oregano": {
+      "status": 200,
+      "lastModified": "Tue, 01 Dec 2026 18:53:31 GMT",
+      "etag": "\"1796151211-gzip\"",
+      "hash": "sha256:6def9c063a8712376934fcad44fb88cfd33d0ad71072329b1de0a3bd5b3b752b",
+      "checkedOn": "2026-12-01"
+    },
+    "https://extension.illinois.edu/herbs/parsley": {
+      "status": 200,
+      "lastModified": "Tue, 01 Dec 2026 18:53:33 GMT",
+      "etag": "\"1796151213-gzip\"",
+      "hash": "sha256:4b514d100049cb72a065a727476bd7f9af056018f12795770d54fbcb95aa5193",
+      "checkedOn": "2026-12-01"
+    },
+    "https://extension.illinois.edu/herbs/rosemary": {
+      "status": 200,
+      "lastModified": "Tue, 01 Dec 2026 18:42:56 GMT",
+      "etag": "\"1796150576-gzip\"",
+      "hash": "sha256:b8d9df2031a6d0bd07a955a79fe08539b3373d81493783086bd3a2761fd3248c",
+      "checkedOn": "2026-12-01"
+    },
+    "https://extension.illinois.edu/herbs/sage": {
+      "status": 200,
+      "lastModified": "Tue, 01 Dec 2026 18:53:38 GMT",
+      "etag": "\"1796151218-gzip\"",
+      "hash": "sha256:4dc24c96799fb693f383fc4293efe675980316e8096c5f88f53b0bbfc9f72df6",
+      "checkedOn": "2026-12-01"
+    },
+    "https://extension.illinois.edu/herbs/savory-summer": {
+      "status": 200,
+      "lastModified": "Tue, 01 Dec 2026 18:41:40 GMT",
+      "etag": "\"1796150500-gzip\"",
+      "hash": "sha256:d9ea99056f82513b619d93bc125b0cc500b0d861d82e1972d85534253754d8f2",
+      "checkedOn": "2026-12-01"
+    },
+    "https://extension.illinois.edu/herbs/tarragon-french": {
+      "status": 200,
+      "lastModified": "Tue, 01 Dec 2026 18:41:36 GMT",
+      "etag": "\"1796150496-gzip\"",
+      "hash": "sha256:211231a5b92b96a67acb1ffb8f8e9e1024d1c4c3f462c335c57c05aaade953fc",
+      "checkedOn": "2026-12-01"
+    },
+    "https://extension.illinois.edu/herbs/thyme": {
+      "status": 200,
+      "lastModified": "Tue, 01 Dec 2026 18:41:50 GMT",
+      "etag": "\"1796150510-gzip\"",
+      "hash": "sha256:227982e49670613b64396b914637dcab47e38a1805383eab3608cc95ce1cef9e",
+      "checkedOn": "2026-12-01"
+    },
+    "https://extension.missouri.edu/publications/g4652": {
+      "status": 200,
+      "lastModified": "Tue, 01 Dec 2026 18:53:19 GMT",
+      "etag": "\"1796151199\"",
+      "hash": "sha256:1442390d8d19d82289f2690b4f3adb9460d4a9e170c0ef1b18bdc2b0997dfe63",
+      "checkedOn": "2026-12-01"
+    },
+    "https://extension.missouri.edu/publications/g4661": {
+      "status": 200,
+      "lastModified": "Tue, 01 Dec 2026 18:53:20 GMT",
+      "etag": "\"1796151200\"",
+      "hash": "sha256:bb4a56d9363c8b77032c3fdf97196c7ab7b7e2fe2bc2b72f9e9969bac6bac61c",
+      "checkedOn": "2026-12-01"
+    },
+    "https://extension.missouri.edu/publications/g6085": {
+      "status": 200,
+      "lastModified": "Tue, 01 Dec 2026 18:50:58 GMT",
+      "etag": "\"1796151058\"",
+      "hash": "sha256:d59ca0ded5d0eb4dec71a1a15f5a0c2a066b4d43229a58ed895c8f19f495942e",
+      "checkedOn": "2026-12-01"
+    },
+    "https://extension.oregonstate.edu/catalog/sp-50-736-flavored-vinegars-sp-50-736": {
+      "status": 200,
+      "lastModified": "Tue, 01 Dec 2026 18:43:36 GMT",
+      "etag": null,
+      "hash": "sha256:d23a7f677a6d7ee5447f2d94db8a5e91954a5fa10e2084fd260bf891094892ba",
+      "checkedOn": "2026-12-01"
+    },
+    "https://extension.psu.edu/freezing-herbs": {
+      "status": 200,
+      "lastModified": null,
+      "etag": null,
+      "hash": "sha256:bb6a5ea2ba31503202b2c117770ae5ec840a50b25a6be59a1928a1f0773a6934",
+      "checkedOn": "2026-12-01"
+    },
+    "https://extension.psu.edu/herb-garden-plants-oregano": {
+      "status": 200,
+      "lastModified": null,
+      "etag": null,
+      "hash": "sha256:a780a5128967db8bfc12c34cbc6908b83384bacebbcaf9e77481e303c1c0f391",
+      "checkedOn": "2026-12-01"
+    },
+    "https://extension.psu.edu/herb-garden-plants-rosemary": {
+      "status": 200,
+      "lastModified": null,
+      "etag": null,
+      "hash": "sha256:3bdca5bb008396ac4ee3d895c8f66db724c250577fa9c42a6d524c09f6d29669",
+      "checkedOn": "2026-12-01"
+    },
+    "https://extension.purdue.edu/foodlink/includes/pubs/Print1perpaper/Vegetables/FENNEL.pdf": {
+      "status": 200,
+      "lastModified": "Wed, 28 Oct 2020 22:18:37 GMT",
+      "etag": "\"1550b9-5b2c28b822151\"",
+      "hash": "sha256:5cf239c04222c19141ee839ab1cf94ae982c288cf444791347b21bf5245d3ba1",
+      "checkedOn": "2026-12-01"
+    },
+    "https://extension.sdstate.edu/preserving-herbs": {
+      "status": 200,
+      "lastModified": "Tue, 01 Dec 2026 18:53:32 GMT",
+      "etag": "W/\"1796151212\"",
+      "hash": "sha256:ac377bcc867f88baa1996868b0b6575263ffcdde82b2a4e034dec652c3789f29",
+      "checkedOn": "2026-12-01"
+    },
+    "https://extension.umd.edu/resource/lavender": {
+      "status": 200,
+      "lastModified": "Tue, 01 Dec 2026 18:53:47 GMT",
+      "etag": "\"1796151227-gzip\"",
+      "hash": "sha256:201563f33e53939e5cd426cadd689ac565b658e11ff86a3e98db89089a8f126b",
+      "checkedOn": "2026-12-01"
+    },
+    "https://extension.umd.edu/resource/mint": {
+      "status": 200,
+      "lastModified": "Tue, 01 Dec 2026 18:26:57 GMT",
+      "etag": "\"1796149617-gzip\"",
+      "hash": "sha256:9ef9539b0793e7d1247519548a5662d4ac190d21347b0c13e53e9ab48e19a115",
+      "checkedOn": "2026-12-01"
+    },
+    "https://extension.umn.edu/planting-and-growing-guides/gardening-hot-weather": {
+      "status": 200,
+      "lastModified": "Tue, 01 Dec 2026 15:41:20 GMT",
+      "etag": null,
+      "hash": "sha256:843706257f3616c093d425cc3b068a5cb51a78c6a0d06e32495e7feec0decc46",
+      "checkedOn": "2026-12-01"
+    },
+    "https://extension.umn.edu/vegetables/growing-basil": {
+      "status": 200,
+      "lastModified": "Tue, 01 Dec 2026 15:27:22 GMT",
+      "etag": null,
+      "hash": "sha256:b848421f4d09f6961f806ba2537ddc3bc0081ef4018b2bc0d26ae17706cb2db5",
+      "checkedOn": "2026-12-01"
+    },
+    "https://extension.unh.edu/resource/how-grow-calendula-calendula-officinalis": {
+      "status": 200,
+      "lastModified": null,
+      "etag": null,
+      "hash": "sha256:071578d79fd30b34cb85d3fcd8b9048e8244c17aba9f83d965cd8d8983492763",
+      "checkedOn": "2026-12-01"
+    },
+    "https://extension.usu.edu/nutrition/research/cilantro": {
+      "status": 200,
+      "lastModified": null,
+      "etag": null,
+      "hash": "sha256:e222d02b0ddb4b7ab842d155d85b6042dab4013b63b0a6ee524d049da3df54e7",
+      "checkedOn": "2026-12-01"
+    },
+    "https://extension.usu.edu/yardandgarden/research/cilantro-coriander-in-the-garden": {
+      "status": 200,
+      "lastModified": null,
+      "etag": null,
+      "hash": "sha256:1a5ee40bbec50eae9a51d4bef8dbeb0000ed9086ce23f8d5bf4966a2ee50ebe3",
+      "checkedOn": "2026-12-01"
+    },
+    "https://extension.usu.edu/yardandgarden/research/fennel-in-the-garden": {
+      "status": 200,
+      "lastModified": null,
+      "etag": null,
+      "hash": "sha256:afe1c7f59c827a361a233c37a64d23d3b204b4f928ad548e843af424b077648f",
+      "checkedOn": "2026-12-01"
+    },
+    "https://extension.usu.edu/yardandgarden/research/french-tarragon-in-the-garden": {
+      "status": 200,
+      "lastModified": null,
+      "etag": null,
+      "hash": "sha256:d541b98dc606a1b01c298899a24b70725062576bc96216b74c3f01608ee44595",
+      "checkedOn": "2026-12-01"
+    },
+    "https://extension.wsu.edu/skagit/2025/07/25/skagit-food-preservation-fennel/": {
+      "status": 200,
+      "lastModified": "Tue, 01 Dec 2026 18:53:26 GMT",
+      "etag": "\"872cdfed7e6fcf1a2a17705b76493bcf\"",
+      "hash": "sha256:548185f5c7122c2c4e604e39b05974c07385ed555d707948535e709e7e5653a4",
+      "checkedOn": "2026-12-01"
+    },
+    "https://fieldreport.caes.uga.edu/publications/C1334/how-to-safely-make-infused-oils/": {
+      "status": 200,
+      "lastModified": "Tue, 01 Dec 2026 18:52:45 GMT",
+      "etag": null,
+      "hash": "sha256:0af398842a7221d48e96680d797163f8edffacb3cbad17e6adbec162ec55a81e",
+      "checkedOn": "2026-12-01"
+    },
+    "https://forage.msu.edu/extension/sorghum-sudangrass-pasture-poses-prussic-acid-and-nitrate-poisoning-risk/": {
+      "status": 200,
+      "lastModified": null,
+      "etag": null,
+      "hash": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "checkedOn": "2026-12-01"
+    },
+    "https://gardeningsolutions.ifas.ufl.edu/plants/edibles/vegetables/stevia/": {
+      "status": 200,
+      "lastModified": "Tue, 01 Dec 2026 04:06:14 GMT",
+      "etag": null,
+      "hash": "sha256:c4575c2eb6e7c9dbf718a64988921883da13327630937fc8bcf213b94f7b9d44",
+      "checkedOn": "2026-12-01"
+    },
+    "https://hort.extension.wisc.edu/articles/calendula-calendula-officinalis/": {
+      "status": 200,
+      "lastModified": null,
+      "etag": null,
+      "hash": "sha256:b4bc28dc5207407934e5922a6bef7a3c4213b390d5967dd851c2d065fa9da153",
+      "checkedOn": "2026-12-01"
+    },
+    "https://hort.extension.wisc.edu/articles/rosemary/": {
+      "status": 200,
+      "lastModified": null,
+      "etag": null,
+      "hash": "sha256:b98c423ac5ee2ce916b6b42dacd6035840838392d0ea1eceeee6dc5552d7bafd",
+      "checkedOn": "2026-12-01"
+    },
+    "https://hort.purdue.edu/newcrop/med-aro/factsheets/LEMONGRASS.html": {
+      "status": 200,
+      "lastModified": null,
+      "etag": null,
+      "hash": "sha256:01649c675771e365dc4f79806a3f925cf22d7009da8ca849409488128af6bc08",
+      "checkedOn": "2026-12-01"
+    },
+    "https://hort.purdue.edu/newcrop/SavoryHerbs/SavoryHerbs.html": {
+      "status": 200,
+      "lastModified": null,
+      "etag": null,
+      "hash": "sha256:8b66acd8b81dee382ddd8684187eb723f330bc4e6f8ce7b262b354dfb6e829d3",
+      "checkedOn": "2026-12-01"
+    },
+    "https://hos.ifas.ufl.edu/media/hosifasufledu/therapeutic-horticulture-activities-database/pdfs/Air-Drying-Leafy-Herbs.pdf": {
+      "status": 200,
+      "lastModified": "Tue, 07 Apr 2026 17:09:32 GMT",
+      "etag": "\"02e244db1c6dc1:0\"",
+      "hash": "sha256:92ae0148a0a1a0f6e0b897631ed88fd11e469cbe8a129835acd2636c7266ea66",
+      "checkedOn": "2026-12-01"
+    },
+    "https://marylandgrows.umd.edu/2019/02/15/tulsi-basil-and-anise-hyssop-easy-useful-and-adaptable/": {
+      "status": 200,
+      "lastModified": null,
+      "etag": null,
+      "hash": "sha256:3b7cace8d3ba0174354c65c55d25c3da19f14cd88ff89521f7eeb371dabe62aa",
+      "checkedOn": "2026-12-01"
+    },
+    "https://nchfp.uga.edu/how/dry/recipes/herbs": {
+      "status": 200,
+      "lastModified": "Tue, 01 Dec 2026 16:40:05 GMT",
+      "etag": null,
+      "hash": "sha256:ec85c08447e66b14029f789223d12e9b933c0a97a4dcdcfe94a3136f60b51027",
+      "checkedOn": "2026-12-01"
+    },
+    "https://ohioline.osu.edu/factsheet/HYG-5360": {
+      "status": 200,
+      "lastModified": "Tue, 01 Dec 2026 17:15:30 GMT",
+      "etag": "\"1796145330-gzip\"",
+      "hash": "sha256:be7393c28c38c3940c49d507de66c734ef1d2f2af940d8c6a76e4e41bf2b1aeb",
+      "checkedOn": "2026-12-01"
+    },
+    "https://plants.ces.ncsu.edu/plants/allium-schoenoprasum/": {
+      "status": 200,
+      "lastModified": null,
+      "etag": null,
+      "hash": "sha256:a289869e3589ca8d842be8edb8b7381e920443873628d92c764795994e8bc9b8",
+      "checkedOn": "2026-12-01"
+    },
+    "https://plants.ces.ncsu.edu/plants/aloysia-citriodora/": {
+      "status": 200,
+      "lastModified": null,
+      "etag": null,
+      "hash": "sha256:15643a21bbf17a8a07eef47c635827dee271a1565b0232d65edeb35bf2983227",
+      "checkedOn": "2026-12-01"
+    },
+    "https://plants.ces.ncsu.edu/plants/artemisia-dracunculus/": {
+      "status": 200,
+      "lastModified": null,
+      "etag": null,
+      "hash": "sha256:2b0bcdb0cbb07304790d9162baaff5da7ba56be68458d80a0a02ece889de9fdd",
+      "checkedOn": "2026-12-01"
+    },
+    "https://plants.ces.ncsu.edu/plants/calendula-officinalis/": {
+      "status": 200,
+      "lastModified": null,
+      "etag": null,
+      "hash": "sha256:0e6c16bd4f2266d8ced40fda30c0c140bdc981fb900f6a0dab72ea7a0d213204",
+      "checkedOn": "2026-12-01"
+    },
+    "https://plants.ces.ncsu.edu/plants/foeniculum-vulgare-var-azoricum/": {
+      "status": 200,
+      "lastModified": null,
+      "etag": null,
+      "hash": "sha256:3c031fee7e240b9e1cd901a8ea9229fb56f68d6aeab31b1fc1010ea2fb47c1e1",
+      "checkedOn": "2026-12-01"
+    },
+    "https://plants.ces.ncsu.edu/plants/hyssopus-officinalis/": {
+      "status": 200,
+      "lastModified": null,
+      "etag": null,
+      "hash": "sha256:83f9470d079cdf784b673a5e9999c87e750cea9e2958ae24e520638318f5126b",
+      "checkedOn": "2026-12-01"
+    },
+    "https://plants.ces.ncsu.edu/plants/lavandula-angustifolia/": {
+      "status": 200,
+      "lastModified": null,
+      "etag": null,
+      "hash": "sha256:82948ada96bb8d80b6c418b5ef134aab430dd264d4a4380c47ab30fd09ca6982",
+      "checkedOn": "2026-12-01"
+    },
+    "https://plants.ces.ncsu.edu/plants/levisticum-officinale/": {
+      "status": 200,
+      "lastModified": null,
+      "etag": null,
+      "hash": "sha256:c0961089455f0efb144b3ae4b1c802e095432958de1d09d0078884cf95512c44",
+      "checkedOn": "2026-12-01"
+    },
+    "https://plants.ces.ncsu.edu/plants/matricaria-chamomilla/": {
+      "status": 200,
+      "lastModified": null,
+      "etag": null,
+      "hash": "sha256:94508cae49a639ac84c133d5f76501a029686e578df1eb007b908655c8f2dbbb",
+      "checkedOn": "2026-12-01"
+    },
+    "https://plants.ces.ncsu.edu/plants/melissa-officinalis/": {
+      "status": 200,
+      "lastModified": null,
+      "etag": null,
+      "hash": "sha256:15c42083ae04231399a3799abc981da8d27f7df398bfb3a7c6e130d1c3488a5a",
+      "checkedOn": "2026-12-01"
+    },
+    "https://plants.ces.ncsu.edu/plants/mentha-spicata/": {
+      "status": 200,
+      "lastModified": null,
+      "etag": null,
+      "hash": "sha256:84666e0eb8d163aa8ea1a242bc0ac143a8e785c2e406a75506714fe42b73be4c",
+      "checkedOn": "2026-12-01"
+    },
+    "https://plants.ces.ncsu.edu/plants/monarda-didyma/": {
+      "status": 200,
+      "lastModified": null,
+      "etag": null,
+      "hash": "sha256:f5fbc0b62cc83e68c30302dcdd0395d39e0c1ac1a77953e8dae8c9205251d846",
+      "checkedOn": "2026-12-01"
+    },
+    "https://plants.ces.ncsu.edu/plants/nepeta-cataria/": {
+      "status": 200,
+      "lastModified": null,
+      "etag": null,
+      "hash": "sha256:42c84f0ad83328125f1932ccee0a8b1b363e89b5cc30983db2d1bf7fe8770460",
+      "checkedOn": "2026-12-01"
+    },
+    "https://plants.ces.ncsu.edu/plants/ocimum-tenuiflorum/": {
+      "status": 200,
+      "lastModified": null,
+      "etag": null,
+      "hash": "sha256:58f928eb4b5fa566388abec35170f6b29519f15b505aff52daaaf9c3cfea1d5c",
+      "checkedOn": "2026-12-01"
+    },
+    "https://plants.ces.ncsu.edu/plants/origanum-majorana/": {
+      "status": 200,
+      "lastModified": null,
+      "etag": null,
+      "hash": "sha256:19552c115d0ef90cd4b0204de5d683200fd204b365412122c078a933cc3c04ee",
+      "checkedOn": "2026-12-01"
+    },
+    "https://plants.ces.ncsu.edu/plants/origanum-vulgare/": {
+      "status": 200,
+      "lastModified": null,
+      "etag": null,
+      "hash": "sha256:a68ab1a1b057764c3d6ca2a1573c8baac1a86e0156aff9578338ff21a57c4459",
+      "checkedOn": "2026-12-01"
+    },
+    "https://plants.ces.ncsu.edu/plants/perilla-frutescens/": {
+      "status": 200,
+      "lastModified": null,
+      "etag": null,
+      "hash": "sha256:096c982f811655df48f45573fc3970fdb33e15aec4b18231e56444487924b452",
+      "checkedOn": "2026-12-01"
+    },
+    "https://plants.ces.ncsu.edu/plants/petroselinum-crispum/": {
+      "status": 200,
+      "lastModified": null,
+      "etag": null,
+      "hash": "sha256:ee5dde3b78bbbf6030a32e94f45d8aa85ee57fa26f47afac22e9a949c48f46bf",
+      "checkedOn": "2026-12-01"
+    },
+    "https://plants.ces.ncsu.edu/plants/pycnanthemum-muticum/": {
+      "status": 200,
+      "lastModified": null,
+      "etag": null,
+      "hash": "sha256:95623904b2ac6c566840e0a7bc6c869a3283a2f8e3e874f61edd0686b5d5805e",
+      "checkedOn": "2026-12-01"
+    },
+    "https://plants.ces.ncsu.edu/plants/salvia-officinalis/": {
+      "status": 200,
+      "lastModified": null,
+      "etag": null,
+      "hash": "sha256:917d95d7ad1bd672113817ddc14dbc48cf6020c76758000593ffd1fc8400e851",
+      "checkedOn": "2026-12-01"
+    },
+    "https://plants.ces.ncsu.edu/plants/salvia-rosmarinus/": {
+      "status": 200,
+      "lastModified": null,
+      "etag": null,
+      "hash": "sha256:e87fa6da0e154f9f23f5ff542f5dbe59fbfcdaaee0aad5faf6ffdf66de3e9ad1",
+      "offPage": [
+        "rosemary-tuscan-blue.seasonalTasks.prune-after-bloom.url",
+        "rosemary-tuscan-blue.sunNeed.2.url"
+      ],
+      "checkedOn": "2026-12-01"
+    },
+    "https://plants.ces.ncsu.edu/plants/satureja-hortensis/": {
+      "status": 200,
+      "lastModified": null,
+      "etag": null,
+      "hash": "sha256:4c83f9b1b3b3db82e9f858a5755b820580474182519891b5344a0b6ee07720aa",
+      "checkedOn": "2026-12-01"
+    },
+    "https://plants.ces.ncsu.edu/plants/stevia-rebaudiana/": {
+      "status": 200,
+      "lastModified": null,
+      "etag": null,
+      "hash": "sha256:9bf1ebe64c8b7f1f81064e8c1772ddeb0554d6ce2cb0b6ee6a0d4db702759bd4",
+      "checkedOn": "2026-12-01"
+    },
+    "https://plants.ces.ncsu.edu/plants/thymus-vulgaris/": {
+      "status": 200,
+      "lastModified": null,
+      "etag": null,
+      "hash": "sha256:4d758e09e331e5290f8d9ac0097953808f5d66b01ca0f38529aa6be1ef46362b",
+      "checkedOn": "2026-12-01"
+    },
+    "https://s3.wp.wsu.edu/uploads/sites/2079/2014/02/Stevia.pdf": {
+      "status": 200,
+      "lastModified": "Tue, 22 May 2018 21:50:04 GMT",
+      "etag": "W/\"93d38606588367dfcd4ba37caeb3b9b3\"",
+      "hash": "sha256:98fc11aaa72eba297b80fe1f3d2b50ce8c2e00f37d6cf50b8325b1981d715aae",
+      "checkedOn": "2026-12-01"
+    },
+    "https://sanweb.lib.msu.edu/DMC/extension_publications/e3179/E3179_Herbs.pdf": {
+      "status": 200,
+      "lastModified": "Fri, 13 Jul 2012 19:39:48 GMT",
+      "etag": "\"f484e-4c4bb3e2e6900\"",
+      "hash": "sha256:efa1d66026d09dc9521e82e4f91d0109944630c6d0d02654d930d8013f4e751f",
+      "checkedOn": "2026-12-01"
+    },
+    "https://site.extension.uga.edu/kbb/anise-hyssop/": {
+      "status": 200,
+      "lastModified": null,
+      "etag": null,
+      "hash": "sha256:c87c3e859ba33adb4a73753a5b15a3580aa81e2a9269806f482fc4657154f38d",
+      "checkedOn": "2026-12-01"
+    },
+    "https://www.extension.purdue.edu/extmedia/HO/HO-189.html": {
+      "status": 200,
+      "lastModified": "Wed, 18 Jun 2008 06:47:04 GMT",
+      "etag": "\"54e481efd1c81:0\"",
+      "hash": "sha256:d3636d72cfe8bd71b20de20659a2a3a780160846fcebc2b524924d3217ebfd29",
+      "checkedOn": "2026-12-01"
+    },
+    "https://www.icams-portal.gov/resources/ofcm/fmh/FMH1/fmh1_2019.pdf": {
+      "status": 200,
+      "lastModified": "Thu, 22 Oct 2026 16:47:31 GMT",
+      "etag": "W/\"cd8d28401e186f1fb88c1e4e1d2c788d\"",
+      "hash": "sha256:6b1122a91a71a0fbaa28ebefa43b232ffc2bf42f30c834804ca67d7d2bad37f1",
+      "offPage": [
+        "entries.metarHourlyPrecipGroup.url"
+      ],
+      "checkedOn": "2026-12-01"
+    },
+    "https://www.kysu.edu/documents/college-of-agriculture-communities-the-sciences/using_herbs_02_2019.pdf": {
+      "status": 200,
+      "lastModified": "Fri, 31 Oct 2025 12:44:28 GMT",
+      "etag": "\"147fb5-64273b9e92eb8\"",
+      "hash": "sha256:877d7d88e47458e80863443c28cff6ceec73140d219bc88872acfa45b8b3eabc",
+      "checkedOn": "2026-12-01"
+    },
+    "https://www.ndsu.edu/agriculture/extension/publications/garden-table-harvesting-herbs-healthy-eating": {
+      "status": 200,
+      "lastModified": "Tue, 01 Dec 2026 18:36:47 GMT",
+      "etag": "\"1796150207-gzip\"",
+      "hash": "sha256:34a7f2e0a3ef92d3513cd6a973c8edc181399796e616cabc8425fdc2703724b5",
+      "checkedOn": "2026-12-01"
+    },
+    "https://www.umass.edu/agriculture-food-environment/home-lawn-garden/fact-sheets/herb-preservation": {
+      "status": 200,
+      "lastModified": "Tue, 01 Dec 2026 18:53:48 GMT",
+      "etag": null,
+      "hash": "sha256:82b26cdf65e97ad765a789604857116cab09dcc68d510f3ea5008298bb642843",
+      "checkedOn": "2026-12-01"
+    },
+    "https://www.uvm.edu/extension/news/growing-herbs-tea": {
+      "status": 200,
+      "lastModified": "Tue, 01 Dec 2026 18:53:50 GMT",
+      "etag": "\"1796151230-zstd\"",
+      "hash": "sha256:72a511bebd7e4ea100db2712be5aa1b832dfb4ae7aad215b2fa7e804d52da38d",
+      "checkedOn": "2026-12-01"
+    },
+    "https://www.uvm.edu/extension/news/using-summer-dried-herbs-and-flowers": {
+      "status": 200,
+      "lastModified": "Tue, 01 Dec 2026 18:54:20 GMT",
+      "etag": "\"1796151260-zstd\"",
+      "hash": "sha256:1d99a58fa385e8feb69c7f183198b7a756e285e407e1c1b2c32858ec0a85a70b",
+      "checkedOn": "2026-12-01"
     }
   },
   "quoteBaseline": {

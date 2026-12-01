@@ -64,7 +64,7 @@
     "vitest": "^5.1.2"
   },
   "dependencies": {
-    "@anthropic-ai/sdk": "^0.133.0",
+    "@anthropic-ai/sdk": "^1.14.0",
     "@cropcard/plugin-validation": "workspace:*",
     "@geoman-io/leaflet-geoman-free": "^2.20.8",
     "@zxing/library": "^0.23.0",

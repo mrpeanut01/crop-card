@@ -4,6 +4,9 @@ settings:
   autoInstallPeers: true
   excludeLinksFromLockfile: false
 
+overrides:
+  '@rollup/plugin-terser': 1.0.1
+
 importers:
 
   .: {}
@@ -1523,8 +1526,8 @@ packages:
       rollup:
         optional: true
 
-  '@rollup/plugin-terser@1.0.2':
-    resolution: {integrity: sha512-+UihHnuLnQDQ/9wog7ym+7oawCXkjTIo0WwkK7s//0mkktTN0VhYk6fGVxH+NtGzW064w5RCGgreMDxRVhHCzw==}
+  '@rollup/plugin-terser@1.0.1':
+    resolution: {integrity: sha512-8/UVzuKqkcP1YydBTd8sToJtc5ukOgahl7iIT/xYUPP3hK3dC29BnMfUVQB+wWCl2EpQHVFhkrge6DLN9jjOMg==}
     engines: {node: '>=20.0.0'}
     peerDependencies:
       rollup: ^2.0.0||^3.0.0||^4.0.0
@@ -5013,7 +5016,7 @@ snapshots:
     optionalDependencies:
       rollup: 4.69.1
 
-  '@rollup/plugin-terser@1.0.2(rollup@4.69.1)':
+  '@rollup/plugin-terser@1.0.1(rollup@4.69.1)':
     dependencies:
       serialize-javascript: 7.1.4
       smob: 1.6.2
@@ -7392,7 +7395,7 @@ snapshots:
       '@rollup/plugin-babel': 6.1.0(@babel/core@7.29.16)(rollup@4.69.1)
       '@rollup/plugin-node-resolve': 16.0.3(rollup@4.69.1)
       '@rollup/plugin-replace': 6.0.3(rollup@4.69.1)
-      '@rollup/plugin-terser': 1.0.2(rollup@4.69.1)
+      '@rollup/plugin-terser': 1.0.1(rollup@4.69.1)
       '@trickfilm400/rollup-plugin-off-main-thread': 3.0.0-pre1
       ajv: 8.20.0
       common-tags: 1.8.2

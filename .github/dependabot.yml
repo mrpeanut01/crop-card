@@ -35,6 +35,12 @@ updates:
       # (visible text changes). Hold 4.1.x until that is reviewed on its own.
       - dependency-name: prettier-plugin-svelte
         versions: ['>=4.2.0']
+      # @rollup/plugin-terser 1.0.2 (via workbox-build) was published with
+      # devDependencies.typescript "catalog:", which makes `pnpm deploy --prod`
+      # in infra/Dockerfile fail. Pinned to 1.0.1 by pnpm.overrides in the root
+      # package.json; drop both once a fixed release is out.
+      - dependency-name: '@rollup/plugin-terser'
+        versions: ['>=1.0.2']
   - package-ecosystem: github-actions
     directory: /
     schedule:

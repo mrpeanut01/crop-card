@@ -840,14 +840,6 @@
       "quote": "GF-3028 INSECTICIDE [Alternate Brand Name: Intrepid Edge®] Group 5 18 INSECTICIDE Active Ingredients: methoxyfenozide",
       "note": "Corrected 2026-09-25 from 62719-707. 62719-707 is SmartStax PRO Enlist Refuge Advanced (a PIP corn seed product). 62719-666 GF-3028 (ABN Intrepid Edge), Corteva, methoxyfenozide 28.3% + spinetoram 5.66%, Active. REI 4 h (p9) matches."
     },
-    "isomate-c-plus-pheromone": {
-      "epaRegistrationNumber": "53575-6",
-      "sourceUrl": "https://www3.epa.gov/pesticides/chem_search/ppls/053575-00006-20140203.pdf",
-      "docDate": "2014-02-03",
-      "page": 1,
-      "quote": "Product Name: Isomate C Plus EPA Reg. No: 53575-6",
-      "note": "Corrected 2026-09-25 from 53575-31. 53575-31 is Isomate CM/LR TT (codling moth + leafroller blend, same registrant). 53575-6 Isomate-C Plus, Pacific Biocontrol, Active, impregnated dispensers; label p2 'It is CRITICAL that ISOMATE C PLUS is applied as directed', pome fruit and walnut use. Label scan is partly garbled OCR."
-    },
     "k-phite-phosphonate": {
       "epaRegistrationNumber": "73806-1",
       "sourceUrl": "https://www3.epa.gov/pesticides/chem_search/ppls/073806-00001-20250130.pdf",
@@ -1177,6 +1169,13 @@
       "page": 1,
       "quote": "Product Name: PROSARO 421 SC FUNGICIDE EPA Registration Number: 264-862",
       "note": "Newest EPA-stamped label found for this registration on 2026-10-08. The PPLS index page (ordspub.epa.gov) returned 502/503 all day, so the label list was taken from the www3.epa.gov PPLS PDF names a web search returned. REI: 'Do not enter or allow worker entry into treated areas during the REI of 12 hours.' (p5). Default rate 6.5 fl oz is the low end of the wheat and barley range '6.5 - 8.2 fl oz per acre' (p10, p13). Top-level PHI 49 is the longest on the label: 'For sweet corn, do not apply within 7 days before harvest of ears or forage and 49 days before the harvest of fodder.' (p11)."
+    },
+    "caparol-prometryn": {
+      "epaRegistrationNumber": "5481-698",
+      "sourceUrl": "https://www3.epa.gov/pesticides/chem_search/ppls/000100-00620-20230131.pdf",
+      "docDate": "2023-01-31",
+      "quote": "Product Name: Caparol 4L Herbicide",
+      "note": "Corrected 2026-12-01 from 100-620 (#883). PPLS transfer history: 100-620 (Syngenta Crop Protection) -> 5481-698 (AMVAC Chemical Corporation, CAPAROL 4L HERBICIDE, Active) on 2026-11-30. No label is filed under 5481-698 yet, so the quote is from the last Syngenta label of the same registration."
     },
     "caramba-metconazole": {
       "epaRegistrationNumber": "7969-246",
@@ -1738,17 +1737,6 @@
       "page": 3,
       "quote": "This product is toxic to bees exposed to treatment for 3 hours following treatment.",
       "note": "Verified 2026-09-25; was {\"beeToxicity\": \"highly-toxic\", \"bloomRestriction\": \"dusk-to-dawn-only\", \"residualToxicityHours\": 3}. LESS protective (highly-toxic -> toxic), based on an explicit label statement: the label says 'toxic', never 'highly toxic' (grep of full 48-page label). Plugin number 62719-707 is a SmartStax PRO corn PIP, so the Intrepid Edge label (62719-666, title GF-3028, PPLS alternate brand INTREPID EDGE) was used. Bloom language is foraging-only ('Do not apply ... if bees may forage on the plants during this time period', p3) and pome directions allow bloom-to-petal-fall sprays -> dusk-to-dawn-only confirmed; 3 h residual confirmed."
-    },
-    "isomate-c-plus-pheromone": {
-      "pollinator": {
-        "beeToxicity": "unknown",
-        "bloomRestriction": "none"
-      },
-      "sourceUrl": "https://www3.epa.gov/pesticides/chem_search/ppls/053575-00006-20090304.pdf",
-      "docDate": "2009-03-04",
-      "page": 1,
-      "quote": "ENVIRONMENT AL HAZARDS For terrestrial uses: Do not apply directly to water, to areas where surface water is present or to intertidal areas below the mean high water mark.",
-      "note": "Verified 2026-09-25; was {\"beeToxicity\": \"relatively-nontoxic\", \"bloomRestriction\": \"none\"}. MORE protective (drops an unsupported claim). Isomate-C Plus (53575-6) labels 2009 and 2014 (the 2014 scan is partly illegible) and 1996/2002 versions have no bee/pollinator statement; the product is a hand-placed pheromone dispenser (p.2 of 2014 label: 'Place dispensers on lateral branches'), so exposure is low in practice, but the label makes no bee claim. Silence -> unknown. Owner may accept relatively-nontoxic as an engineering judgment, not a label fact."
     },
     "javelin-wg": {
       "pollinator": {
@@ -4608,14 +4596,6 @@
       "quote": "Use EXPRESS XP herbicide at 0.33 oz/A (0.0155 Lb. ai/A) (except oats) for heavy infestation",
       "note": "Both candidate labels are dry granules rated in dry oz/A: Express XP 'Dry Flowable' (p3) and Express with TotalSol 'Soluble Granule' (279-9594, 2022-12-20, p3; 'Use 0.375 oz/A ... to 0.5 oz/A' p12). Dry oz is correct whichever product the plugin means; formulation stays gapped."
     },
-    "isomate-c-plus-pheromone": {
-      "defaultUnit": "count",
-      "sourceUrl": "https://www3.epa.gov/pesticides/chem_search/ppls/053575-00006-20140203.pdf",
-      "docDate": "2014-02-03",
-      "page": 2,
-      "quote": "400 dispensers per acre (2.88 fl oz or 72.91 g a.i. per application).",
-      "note": "Label rate is a dispenser count (min 200, typically 400 per acre). Schema ratePerAcre.unit cannot be 'count', so the 400 'oz' rate needs a schema-level decision (see contradictions)."
-    },
     "miravis-ace": {
       "defaultUnit": "fl-oz",
       "sourceUrl": "https://www3.epa.gov/pesticides/chem_search/ppls/000100-01645-20260930.pdf",
@@ -5019,13 +4999,6 @@
       "docDate": "2026-09-25",
       "quote": "No Intrepid Edge / GF-3028 product among OMRI NOP results"
     },
-    "isomate-c-plus-pheromone": {
-      "omriListed": false,
-      "sourceUrl": "https://www.omri.org/omri-search?query=Isomate",
-      "docDate": "2026-10-08",
-      "quote": "OMRI search 'Isomate' (NOP): 9 Pacific Biocontrol Isomate products (C TT, CM Flex, CM Mist, CM Mist Plus, CM/OFM Mist Plus, CM/OFM TT, M Rosso, OFM TT, VMB), no Isomate-C Plus",
-      "note": "omriListed, certifiedOrganicAllowed and transitioningAllowed removed (#779)."
-    },
     "jms-stylet-oil-omri": {
       "omriListed": true,
       "sourceUrl": "https://www.omri.org/omri-search?query=Stylet",
@@ -5397,8 +5370,8 @@
     "suppress-ec": {
       "omriListed": true,
       "sourceUrl": "https://www.omri.org/omri-search?query=Suppress",
-      "docDate": "2026-10-08",
-      "quote": "San Agrow SUPPRESS Herbicide EC | SAN Group Biotech USA, Inc. | wba-2473 | NOP | Allowed with Restrictions | expires 2026-12-01"
+      "docDate": "2026-12-01",
+      "quote": "San Agrow SUPPRESS Herbicide EC | SAN Group Biotech USA, Inc. | wba-2473 | NOP | Allowed with Restrictions | expires 2027-12-01"
     },
     "surround-wp": {
       "omriListed": true,
@@ -5512,6 +5485,10 @@
     }
   },
   "retired": {
+    "isomate-c-plus-pheromone": {
+      "retiredOn": "2026-12-01",
+      "reason": "PPLS shows 53575-6 Isomate-C Plus Inactive since 2026-11-13 (cancelled for maintenance fee non-payment, no response); no successor registration (#883)."
+    },
     "admiral-igr": {
       "retiredOn": "2026-09-25",
       "reason": "No US product named Admiral; its 71711-2 is Moncut CL, a fungicide."

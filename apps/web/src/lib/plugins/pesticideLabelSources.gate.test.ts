@@ -432,7 +432,7 @@ describe('pesticide label sources (#640 #661 #716)', () => {
         expect(organicInputClass(byId.get(id))).toBe('allowed');
         expect(SOURCES.complianceFlags[id].omriListed).toBe(true);
       }
-      for (const id of ['isomate-c-plus-pheromone', 'spear-lep', 'corn-gluten-meal-pre']) {
+      for (const id of ['spear-lep', 'corn-gluten-meal-pre']) {
         expect(organicInputClass(byId.get(id))).toBe('not-marked');
       }
     });

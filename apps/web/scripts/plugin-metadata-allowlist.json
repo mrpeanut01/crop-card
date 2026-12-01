@@ -72,11 +72,6 @@
       "reason": "Generic Btk active-ingredient plugin with no brand or rate: registered Btk products are DF, WG, WP, liquid and dust (Javelin WG, DiPel DF), so no single code applies. Use the brand plugins (dipel-df, javelin-wg). Permanent gap (panel ruling 2026-10-05, #553, 3-0): this plugin names no single registered product, so no label can ever supply the value."
     },
     {
-      "pluginId": "isomate-c-plus-pheromone",
-      "field": "formulation",
-      "reason": "Hand-applied pheromone twist-tie dispenser (PPLS 'Impregnated Materials'). The enum only has spray, granule and dust codes, each mapped to liquid or dry, and neither fits a dispenser. Formulation only feeds the liquid/dry default-unit derivation, and the plugin already sets defaultUnit 'count', so no schema change is proposed. Permanent gap (panel ruling 2026-10-05, #553, 3-0)."
-    },
-    {
       "pluginId": "jms-stylet-oil-omri",
       "field": "formulation",
       "reason": "Label 65564-1 prints only 'spray emulsion'; the JMS Flower Farms Organic Stylet-Oil SDS (2002) says 'paraffinic oil plus non-ionic emulsification system', not a formulation type. 'Emulsifiable concentrate' appears only in a New Zealand SDS issued by Etec Crop Solutions (NZ registration, 2017). 2026-10-05 pass: JMS Organic Stylet-Oil SDS (issued 2018-02-06) gives only 'Physical State Liquid'. Permanent gap (panel ruling 2026-10-05, #553, 3-0): reopen only if the registrant publishes a qualifying label, tech sheet or SDS."

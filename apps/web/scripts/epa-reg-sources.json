@@ -205,7 +205,8 @@
     },
     "laudis": {
       "epaRegistrationNumber": "264-860",
-      "sourceUrl": "https://www3.epa.gov/pesticides/chem_search/ppls/000264-00860-20180921.pdf",
+      "sourceUrl": "https://www3.epa.gov/pesticides/chem_search/ppls/000264-00860-20261030.pdf",
+      "docDate": "2026-10-30",
       "matchedTitle": "Laudis Herbicide"
     },
     "liberty-280-sl": {
@@ -538,16 +539,16 @@
     },
     "topsin-m-wsb": {
       "epaRegistrationNumber": "8033-125",
-      "sourceUrl": "https://www3.epa.gov/pesticides/chem_search/ppls/008033-00125-20260625.pdf",
-      "docDate": "2026-06-25",
+      "sourceUrl": "https://www3.epa.gov/pesticides/chem_search/ppls/008033-00125-20261105.pdf",
+      "docDate": "2026-11-05",
       "page": 3,
       "quote": "THIOPHANATE-METHYL GROUP 1 FUNGICIDE TOPSIN® M WSB THIOPHANATE-METHYL FUNGICIDE IN WATER SOLUBLE BAGS 70% Wettable Powder",
       "note": "Resolves allowlist: PPLS shows 73545-16 (Nisso TM) transferred into 8033-125 (Nippon Soda, Active) on 2013-04-30, so 8033-125 is the current registration. Plugin names UPL: PPLS search lists UPL's supplemental 8033-125-70506 'TOPSIN M WSB' (Active) but PPLS has no label file for it, so the primary number is proposed."
     },
     "valor-sx": {
       "epaRegistrationNumber": "59639-99",
-      "sourceUrl": "https://www3.epa.gov/pesticides/chem_search/ppls/059639-00099-20260917.pdf",
-      "docDate": "2026-09-17",
+      "sourceUrl": "https://www3.epa.gov/pesticides/chem_search/ppls/059639-00099-20261125.pdf",
+      "docDate": "2026-11-25",
       "page": 3,
       "quote": "Valor® Herbicide is a water dispersible granule containing 51% active ingredient.",
       "note": "PPLS record 59639-99 (Valent, Active) lists alternate brand names 'VALOR SX HERBICIDE' and 'VALOR(R) SX HERBICIDE' (also Chateau, Payload WDG); label body uses 'Valor Herbicide'. Valor SX = the WDG 51% flumioxazin; Valor EZ is a separate SC registration (59639-127/-221). Resolves the prior 'Valor vs Valor SX' reason."
@@ -618,8 +619,8 @@
     },
     "axxe-ammonium-nonanoate": {
       "epaRegistrationNumber": "70299-23",
-      "sourceUrl": "https://www3.epa.gov/pesticides/chem_search/ppls/070299-00023-20210205.pdf",
-      "docDate": "2021-02-05",
+      "sourceUrl": "https://www3.epa.gov/pesticides/chem_search/ppls/070299-00023-20261014.pdf",
+      "docDate": "2026-10-14",
       "page": 3,
       "quote": "AXXE Broad Spectrum Herbicide; EPA Reg. No. 70299-23 ... MASTER LABEL AXXE Broad Spectrum Herbicide Non-selective Herbicide",
       "note": "Corrected 2026-09-25 from 70299-21. 70299-21 is SaniDate Sanitizing Wipes (BioSafe). 70299-23 AXXE (BioSafe Systems, Active): ammonium nonanoate 40%, PPLS formulation Soluble Concentrate; matches plugin SL. Plugin 9 qt/A falls within the label's 6-8% v/v at >=30 gal/A (p7-8)."
@@ -1081,11 +1082,11 @@
     },
     "trilogy-neem": {
       "epaRegistrationNumber": "70051-2",
-      "sourceUrl": "https://www3.epa.gov/pesticides/chem_search/ppls/070051-00002-20230602.pdf",
-      "docDate": "2023-06-02",
-      "page": 1,
-      "quote": "Revision of Alternate Brand Names to only include - Neemgard, Nimbuz, Triact 70 EC, Trilogy, Trilogy PHC, Triact 64 L, Trilogy 70 EC, and Trilogy 64 EC Product Name: Neem Oil 70%",
-      "note": "Verified 2026-09-25 (confirmed). PPLS title 'Neem Oil 70%' (Certis USA, Active; clarified hydrophobic neem oil 70%) with alternate brands incl. TRILOGY. The brand is named in the EPA acceptance letter for this label. REI 4 h (p.5) and 'Can be Used Up to Day of Harvest' (p.3) match the plugin."
+      "sourceUrl": "https://www3.epa.gov/pesticides/chem_search/ppls/070051-00002-20261120.pdf",
+      "docDate": "2026-11-20",
+      "page": 25,
+      "quote": "Neem Oil 70% Master Label ... List of Alternate Brand Names: Neemgard Nimbuz Triact 70 EC Trilogy Trilogy PHC Triact 64 L Trilogy 70 EC Trilogy 64 EC",
+      "note": "Verified 2026-09-25 (confirmed). PPLS title 'Neem Oil 70%' (Certis USA, Active; clarified hydrophobic neem oil 70%) with alternate brands incl. TRILOGY. Re-quoted 2026-12-01 from the 2026-11-20 label (#883): its acceptance letter no longer names the brands, so the quote is the master label's alternate brand list. REI 4 h and 'Can be Used Up to Day of Harvest' (p.3) still match the plugin."
     },
     "velum-prime-fluopyram-nematicide": {
       "epaRegistrationNumber": "264-1078",
@@ -2633,8 +2634,8 @@
         "beeToxicity": "toxic",
         "bloomRestriction": "none"
       },
-      "sourceUrl": "https://www3.epa.gov/pesticides/chem_search/ppls/008033-00125-20260625.pdf",
-      "docDate": "2026-06-25",
+      "sourceUrl": "https://www3.epa.gov/pesticides/chem_search/ppls/008033-00125-20261105.pdf",
+      "docDate": "2026-11-05",
       "page": 5,
       "quote": "Pollinator Hazard Statement This product is moderately toxic to bees and other pollinating non-target insects exposed to direct treatment on blooming crops or weeds.",
       "note": "Label says 'moderately toxic' (not in the mapping) -> mapped to the more protective 'toxic', as for acramite-bifenazate. The only bee restrictions are under 'Advisory Best Management Practices for Pollinator Protection' (p16: 'Avoid applications when bees are actively foraging'), which are advisory, so no bloom restriction."
@@ -2644,9 +2645,9 @@
         "beeToxicity": "toxic",
         "bloomRestriction": "dusk-to-dawn-only"
       },
-      "sourceUrl": "https://www3.epa.gov/pesticides/chem_search/ppls/070051-00002-20230602.pdf",
-      "docDate": "2023-06-02",
-      "page": 4,
+      "sourceUrl": "https://www3.epa.gov/pesticides/chem_search/ppls/070051-00002-20261120.pdf",
+      "docDate": "2026-11-20",
+      "page": 7,
       "quote": "BEE HAZARD This product is toxic to bees exposed to direct treatment. Do not apply this product while bees are actively visiting the treatment area.",
       "note": "Same BEE HAZARD box repeated on pp19 and 29 (Neem Oil 70% master label; Trilogy is an alternate brand name). The foraging statement maps to dusk-to-dawn-only."
     },
@@ -2800,8 +2801,8 @@
     },
     "axxe-ammonium-nonanoate": {
       "formulation": "SL",
-      "sourceUrl": "https://www3.epa.gov/pesticides/chem_search/ppls/070299-00023-20210205.pdf",
-      "docDate": "2020-06-17",
+      "sourceUrl": "https://www3.epa.gov/pesticides/chem_search/ppls/070299-00023-20261014.pdf",
+      "docDate": "2026-10-14",
       "page": 7,
       "quote": "AXXE Broad Spectrum Herbicide is completely soluble in water and requires only nominal mixing.",
       "note": "No formulation code printed; liquid concentrate (3.3 lbs ammonium nonanoate per US gallon, p3) that is completely water-soluble. PPLS formulation field corroborates: 'Soluble Concentrate'. Lower confidence than a printed code. Label version V10 dated 2020-06-17, accepted 2021-02-05."
@@ -3056,8 +3057,8 @@
     },
     "laudis": {
       "formulation": "SC",
-      "sourceUrl": "https://www3.epa.gov/pesticides/chem_search/ppls/000264-00860-20180921.pdf",
-      "docDate": "2018-09-21",
+      "sourceUrl": "https://www3.epa.gov/pesticides/chem_search/ppls/000264-00860-20261030.pdf",
+      "docDate": "2026-10-30",
       "page": 12,
       "quote": "LAUDIS Herbicide is a suspension concentrate that requires the use of an external federally approved surfactant",
       "note": "Bayer Laudis, EPA Reg. 264-860 (Active). The PPLS record's formulation field says 'Soluble Concentrate', which disagrees with the label wording; label used."
@@ -3325,8 +3326,8 @@
     },
     "topsin-m-wsb": {
       "formulation": "WP",
-      "sourceUrl": "https://www3.epa.gov/pesticides/chem_search/ppls/008033-00125-20260625.pdf",
-      "docDate": "2026-06-25",
+      "sourceUrl": "https://www3.epa.gov/pesticides/chem_search/ppls/008033-00125-20261105.pdf",
+      "docDate": "2026-11-05",
       "page": 3,
       "quote": "TOPSIN® M WSB THIOPHANATE-METHYL FUNGICIDE IN WATER SOLUBLE BAGS 70% Wettable Powder",
       "note": "Wettable powder in water-soluble bags; label calls it Wettable Powder; PPLS formulation Wettable Powder."
@@ -3341,16 +3342,16 @@
     },
     "trilogy-neem": {
       "formulation": "EC",
-      "sourceUrl": "https://www3.epa.gov/pesticides/chem_search/ppls/070051-00002-20230602.pdf",
-      "docDate": "2023-06-02",
-      "page": 1,
-      "quote": "Alternate Brand Names to only include - Neemgard, Nimbuz, Triact 70 EC, Trilogy, Trilogy PHC, Triact 64 L, Trilogy 70 EC, and Trilogy 64 EC",
+      "sourceUrl": "https://www3.epa.gov/pesticides/chem_search/ppls/070051-00002-20261120.pdf",
+      "docDate": "2026-11-20",
+      "page": 25,
+      "quote": "List of Alternate Brand Names: Neemgard Nimbuz Triact 70 EC Trilogy Trilogy PHC Triact 64 L Trilogy 70 EC Trilogy 64 EC",
       "note": "'Trilogy' is an alternate brand name of Neem Oil 70% (70051-2); the same registration's Trilogy ABNs print 'EC' ('Trilogy 70 EC', 'Trilogy 64 EC') and the mixing directions refer to emulsification (p.6). PPLS formulation field says 'Oils (no added pesticide)'. Reviewer may prefer keep-gap if the plain 'Trilogy' container must itself print the code."
     },
     "valor-sx": {
       "formulation": "WDG",
-      "sourceUrl": "https://www3.epa.gov/pesticides/chem_search/ppls/059639-00099-20260917.pdf",
-      "docDate": "2026-09-17",
+      "sourceUrl": "https://www3.epa.gov/pesticides/chem_search/ppls/059639-00099-20261125.pdf",
+      "docDate": "2026-11-25",
       "page": 3,
       "quote": "Valor® Herbicide is a water dispersible granule containing 51% active ingredient."
     },
@@ -3642,9 +3643,9 @@
         "path": "preHarvestIntervalDays",
         "from": 1,
         "to": 40,
-        "sourceUrl": "https://www3.epa.gov/pesticides/chem_search/ppls/008033-00125-20260625.pdf",
-        "docDate": "2026-06-25",
-        "page": "PDF page 19",
+        "sourceUrl": "https://www3.epa.gov/pesticides/chem_search/ppls/008033-00125-20261105.pdf",
+        "docDate": "2026-11-05",
+        "page": "PDF pages 19-20",
         "quote": "Canola, ... -PHI: 40 days",
         "note": "Raised to the longest pre-harvest interval on the label (issue #661); it is the fallback for crops with no per-crop row."
       }
@@ -5648,8 +5649,8 @@
     },
     "axxe-ammonium-nonanoate": {
       "reEntryIntervalHours": 4,
-      "sourceUrl": "https://www3.epa.gov/pesticides/chem_search/ppls/070299-00023-20210205.pdf",
-      "docDate": "2021-02-05",
+      "sourceUrl": "https://www3.epa.gov/pesticides/chem_search/ppls/070299-00023-20261014.pdf",
+      "docDate": "2026-10-14",
       "page": 6,
       "quote": "Do not enter or allow worker entry into treated areas during the restricted-entry interval (REI) of 4 hours."
     },
@@ -5817,9 +5818,9 @@
     },
     "laudis": {
       "reEntryIntervalHours": 12,
-      "sourceUrl": "https://www3.epa.gov/pesticides/chem_search/ppls/000264-00860-20180921.pdf",
-      "docDate": "2018-09-21",
-      "page": 4,
+      "sourceUrl": "https://www3.epa.gov/pesticides/chem_search/ppls/000264-00860-20261030.pdf",
+      "docDate": "2026-10-30",
+      "page": 5,
       "quote": "Do not enter or allow worker entry into treated areas during the restricted entry interval (REI) of 12 hours."
     },
     "liberty-280-sl": {
@@ -5958,8 +5959,8 @@
     },
     "stadia": {
       "reEntryIntervalHours": 12,
-      "sourceUrl": "https://www3.epa.gov/pesticides/chem_search/ppls/091234-00031-20240516.pdf",
-      "docDate": "2024-05-16",
+      "sourceUrl": "https://www3.epa.gov/pesticides/chem_search/ppls/091234-00031-20261102.pdf",
+      "docDate": "2026-11-02",
       "page": 6,
       "quote": "Do not enter or allow worker entry into treated areas during this restricted entry interval (REI) of 12 hours."
     },
@@ -5986,8 +5987,8 @@
     },
     "valor-sx": {
       "reEntryIntervalHours": 12,
-      "sourceUrl": "https://www3.epa.gov/pesticides/chem_search/ppls/059639-00099-20260917.pdf",
-      "docDate": "2026-09-17",
+      "sourceUrl": "https://www3.epa.gov/pesticides/chem_search/ppls/059639-00099-20261125.pdf",
+      "docDate": "2026-11-25",
       "page": 5,
       "quote": "DO NOT enter or allow worker entry into treated areas during the restricted entry interval (REI) of 12 hours."
     },
@@ -8056,9 +8057,9 @@
           "apple-orchard"
         ],
         "preHarvestIntervalDays": 1,
-        "sourceUrl": "https://www3.epa.gov/pesticides/chem_search/ppls/008033-00125-20260625.pdf",
-        "docDate": "2026-06-25",
-        "page": "PDF pages 17-18",
+        "sourceUrl": "https://www3.epa.gov/pesticides/chem_search/ppls/008033-00125-20261105.pdf",
+        "docDate": "2026-11-05",
+        "page": "PDF pages 18-19",
         "quote": "Apples ... -PHI: 1 day"
       },
       {
@@ -8072,8 +8073,8 @@
           "bean-kentucky-blue-pole-seed-standard-cruiser-treated-1-000-seed"
         ],
         "preHarvestIntervalDays": 14,
-        "sourceUrl": "https://www3.epa.gov/pesticides/chem_search/ppls/008033-00125-20260625.pdf",
-        "docDate": "2026-06-25",
+        "sourceUrl": "https://www3.epa.gov/pesticides/chem_search/ppls/008033-00125-20261105.pdf",
+        "docDate": "2026-11-05",
         "page": "PDF pages 18-19",
         "quote": "Beans, dry Snap bean Wax bean ... -PHI: all other States, 14 days for ... succulent beans and lima beans, 28 ... days for dry beans."
       },
@@ -8085,8 +8086,8 @@
           "southern-pea-pinkeye-purple-hull"
         ],
         "preHarvestIntervalDays": 28,
-        "sourceUrl": "https://www3.epa.gov/pesticides/chem_search/ppls/008033-00125-20260625.pdf",
-        "docDate": "2026-06-25",
+        "sourceUrl": "https://www3.epa.gov/pesticides/chem_search/ppls/008033-00125-20261105.pdf",
+        "docDate": "2026-11-05",
         "page": "PDF pages 18-19",
         "quote": "Beans, dry Lima bean Pinto bean Blackeyed pea Cowpea ... -PHI: California only, 14 days for ... succulent beans, 28 days for dry ... beans and lima beans. ... -PHI: all other States, 14 days for ... succulent beans and lima beans, 28 ... days for dry beans.",
         "note": "Dry beans 28 days. Lima beans are 14 days outside California and 28 in California, and lima beans and southern peas may be picked green or dry, so 28 days is kept."
@@ -8094,9 +8095,9 @@
       {
         "cropFamily": "cucurbit",
         "preHarvestIntervalDays": 1,
-        "sourceUrl": "https://www3.epa.gov/pesticides/chem_search/ppls/008033-00125-20260625.pdf",
-        "docDate": "2026-06-25",
-        "page": "PDF page 20",
+        "sourceUrl": "https://www3.epa.gov/pesticides/chem_search/ppls/008033-00125-20261105.pdf",
+        "docDate": "2026-11-05",
+        "page": "PDF page 21",
         "quote": "Cucurbits: Cantaloupe, Cucumbers, Melons, Pumpkins, Squash, and Watermelon ... - PHI: 1 day"
       },
       {
@@ -8109,25 +8110,25 @@
           "grape-pinot-noir"
         ],
         "preHarvestIntervalDays": 7,
-        "sourceUrl": "https://www3.epa.gov/pesticides/chem_search/ppls/008033-00125-20260625.pdf",
-        "docDate": "2026-06-25",
-        "page": "PDF page 21",
+        "sourceUrl": "https://www3.epa.gov/pesticides/chem_search/ppls/008033-00125-20261105.pdf",
+        "docDate": "2026-11-05",
+        "page": "PDF page 22",
         "quote": "Grapes ... -PHI: 7 days"
       },
       {
         "cropPluginIds": ["peanut-virginia-jumbo"],
         "preHarvestIntervalDays": 14,
-        "sourceUrl": "https://www3.epa.gov/pesticides/chem_search/ppls/008033-00125-20260625.pdf",
-        "docDate": "2026-06-25",
-        "page": "PDF page 26",
+        "sourceUrl": "https://www3.epa.gov/pesticides/chem_search/ppls/008033-00125-20261105.pdf",
+        "docDate": "2026-11-05",
+        "page": "PDF page 27",
         "quote": "Peanuts ... -PHI: 14 days"
       },
       {
         "cropPluginIds": ["pear-bartlett", "pear-bosc", "pear-asian-shinseiki"],
         "preHarvestIntervalDays": 1,
-        "sourceUrl": "https://www3.epa.gov/pesticides/chem_search/ppls/008033-00125-20260625.pdf",
-        "docDate": "2026-06-25",
-        "page": "PDF pages 26-27",
+        "sourceUrl": "https://www3.epa.gov/pesticides/chem_search/ppls/008033-00125-20261105.pdf",
+        "docDate": "2026-11-05",
+        "page": "PDF pages 27-28",
         "quote": "Pears ... -PHI: 1 day"
       },
       {
@@ -8140,17 +8141,17 @@
           "potato-yukon-gold"
         ],
         "preHarvestIntervalDays": 21,
-        "sourceUrl": "https://www3.epa.gov/pesticides/chem_search/ppls/008033-00125-20260625.pdf",
-        "docDate": "2026-06-25",
-        "page": "PDF pages 29-30",
+        "sourceUrl": "https://www3.epa.gov/pesticides/chem_search/ppls/008033-00125-20261105.pdf",
+        "docDate": "2026-11-05",
+        "page": "PDF pages 30-31",
         "quote": "Potatoes ... -Pre-harvest interval: 21 days"
       },
       {
         "cropPluginIds": ["soybean-asgrow-roundup-ready-2-xtend"],
         "preHarvestIntervalDays": 21,
-        "sourceUrl": "https://www3.epa.gov/pesticides/chem_search/ppls/008033-00125-20260625.pdf",
-        "docDate": "2026-06-25",
-        "page": "PDF page 30",
+        "sourceUrl": "https://www3.epa.gov/pesticides/chem_search/ppls/008033-00125-20261105.pdf",
+        "docDate": "2026-11-05",
+        "page": "PDF page 31",
         "quote": "Soybeans ... -Pre-harvest interval: 21 days"
       },
       {
@@ -8165,10 +8166,10 @@
           "plum-stanley"
         ],
         "preHarvestIntervalDays": 1,
-        "sourceUrl": "https://www3.epa.gov/pesticides/chem_search/ppls/008033-00125-20260625.pdf",
-        "docDate": "2026-06-25",
-        "page": "PDF pages 32-34",
-        "quote": "Stone Fruit - Apricots - Cherries - Nectarines - Peaches - Plums ... -Pre-harvest interval: 1 day"
+        "sourceUrl": "https://www3.epa.gov/pesticides/chem_search/ppls/008033-00125-20261105.pdf",
+        "docDate": "2026-11-05",
+        "page": "PDF pages 33-35",
+        "quote": "Stone Fruit ... -Pre-harvest interval: 1 day ... - Apricots ... - Cherries ... - Nectarines ... - Peaches ... - Plums"
       },
       {
         "cropPluginIds": [
@@ -8177,9 +8178,9 @@
           "strawberry-jewel"
         ],
         "preHarvestIntervalDays": 1,
-        "sourceUrl": "https://www3.epa.gov/pesticides/chem_search/ppls/008033-00125-20260625.pdf",
-        "docDate": "2026-06-25",
-        "page": "PDF page 34",
+        "sourceUrl": "https://www3.epa.gov/pesticides/chem_search/ppls/008033-00125-20261105.pdf",
+        "docDate": "2026-11-05",
+        "page": "PDF page 35",
         "quote": "Strawberries ... -Pre-harvest interval: 1 day"
       }
     ],
@@ -28790,9 +28791,9 @@
         "amount": 3,
         "unit": "fl-oz"
       },
-      "sourceUrl": "https://www3.epa.gov/pesticides/chem_search/ppls/000264-00860-20180921.pdf",
-      "docDate": "2018-09-21",
-      "page": 13,
+      "sourceUrl": "https://www3.epa.gov/pesticides/chem_search/ppls/000264-00860-20261030.pdf",
+      "docDate": "2026-10-30",
+      "page": 14,
       "quote": "Apply LAUDIS Herbicide at 3 fl oz/A per application.",
       "note": "Corn section '(Field Corn, Popcorn, Seed Corn and Sweet Corn)'; one postemergence rate for every corn type. Checked 2026-10-08 (#737)."
     },
@@ -29186,9 +29187,9 @@
         "amount": 6,
         "unit": "fl-oz",
         "period": "growing-season",
-        "sourceUrl": "https://www3.epa.gov/pesticides/chem_search/ppls/000264-00860-20180921.pdf",
-        "docDate": "2018-09-21",
-        "page": 13,
+        "sourceUrl": "https://www3.epa.gov/pesticides/chem_search/ppls/000264-00860-20261030.pdf",
+        "docDate": "2026-10-30",
+        "page": 14,
         "quote": "Do NOT exceed a total of 6 fl oz/A of LAUDIS Herbicide (0.16 lb ai) per growing season on field corn or popcorn, or 3 fl oz/A (0.08 lb ai) per growing season on sweet corn.",
         "note": "Corn section \"Crop – Specific Restrictions\"; field corn and popcorn rows. Checked 2026-10-09 against the PPLS file (#820)."
       },
@@ -29206,9 +29207,9 @@
         "amount": 3,
         "unit": "fl-oz",
         "period": "growing-season",
-        "sourceUrl": "https://www3.epa.gov/pesticides/chem_search/ppls/000264-00860-20180921.pdf",
-        "docDate": "2018-09-21",
-        "page": 13,
+        "sourceUrl": "https://www3.epa.gov/pesticides/chem_search/ppls/000264-00860-20261030.pdf",
+        "docDate": "2026-10-30",
+        "page": 14,
         "quote": "Do NOT exceed a total of 6 fl oz/A of LAUDIS Herbicide (0.16 lb ai) per growing season on field corn or popcorn, or 3 fl oz/A (0.08 lb ai) per growing season on sweet corn.",
         "note": "Corn section \"Crop – Specific Restrictions\"; sweet corn row. Checked 2026-10-09 against the PPLS file (#820)."
       }

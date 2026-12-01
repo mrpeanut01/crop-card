@@ -3,7 +3,7 @@
   "license": "MIT",
   "version": "0.0.1",
   "private": true,
-  "description": "CropCard — offline-first PWA replacing the paper Field Card for small-plot row crop herbicide planning, planting, and harvest tracking.",
+  "description": "CropCard \u2014 offline-first PWA replacing the paper Field Card for small-plot row crop herbicide planning, planting, and harvest tracking.",
   "packageManager": "pnpm@9.12.3",
   "engines": {
     "node": ">=22.0.0"
@@ -20,5 +20,10 @@
     "db:migrate": "pnpm --filter @cropcard/web db:migrate",
     "db:reset": "pnpm --filter @cropcard/web db:reset",
     "gen:safety-snapshot": "pnpm --filter @cropcard/plugin-validation gen:safety-snapshot"
+  },
+  "pnpm": {
+    "overrides": {
+      "@rollup/plugin-terser": "1.0.1"
+    }
   }
 }

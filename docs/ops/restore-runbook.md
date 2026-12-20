@@ -19,11 +19,21 @@ recoverable for 14 to 30 days through Azure. To reach a point older than 24
 hours, undelete that generation's snapshot and WAL blobs from their previous
 versions first, then run `litestream restore -generation <id> -timestamp <t>`.
 
-Retention was 7 days until 2026-11. Every cold start (about 60 a day) begins a
-new generation, and `litestream restore` lists the snapshots and WAL of every
-generation it keeps, so the 7-day window meant about 420 generations listed on
-each boot: 7.9 million ListBlobs calls and about $65 of the storage bill a
-month.
+Expired generations are deleted by Litestream's own retention check, which
+runs every 2 minutes (`retention-check-interval`). Until 2026-12 it ran on
+Litestream's default of 1 hour. The app scales to zero about 4 minutes after a
+cold start, so the check did not get to run and old generations were kept, whatever
+`retention` said. Every cold start (about 40 to 60 a day) begins a new
+generation, and `litestream restore` lists the snapshots and WAL of every
+stored generation, so by December each boot listed about 4,900 generations:
+about 9,800 ListBlobs calls and 40 s of boot time, or 400,000 to 600,000 calls
+a day and about $124 a month. Keep the interval well under the shortest
+instance life (`apps/web/src/lib/server/ops/litestreamConfig.test.ts` checks it).
+
+The first few boots after that change clear the backlog. If the app scales to
+zero partway through, Litestream may log `level=ERROR msg="retainer error"`
+with `context canceled`, which trips the `replication-errors` alert; the next
+boot carries on from there. Boots with no backlog finish the check in seconds.
 
 ## How a container boots
 
@@ -160,7 +170,7 @@ still queued on those devices and replay on their next sync.
 
 ## Recover deleted or overwritten blobs
 
-Litestream deletes old snapshots and WAL segments itself after 7 days;
+Litestream deletes old snapshots and WAL segments itself after 24 hours;
 anything else that deletes or overwrites a blob leaves a recoverable copy.
 
 ```sh

@@ -19,11 +19,16 @@ dbs:
         bucket: ${AZURE_BLOB_CONTAINER}
         path: cropcard.db
         # 24 hours of point-in-time restore. Every cold start begins a new
-        # generation, and each restore lists every generation it keeps, so a
-        # 7-day window (about 420 generations at 60 starts a day) cost about
-        # $65 a month in ListBlobs calls. Older points are still recoverable
-        # from the 30-day blob versions (docs/ops/restore-runbook.md).
+        # generation, and each restore lists every generation still stored.
+        # Older points are still recoverable from the 30-day blob versions
+        # (docs/ops/restore-runbook.md).
         retention: 24h
+        # Litestream only deletes expired generations when this ticker fires,
+        # and the default is 1h. The app scales to zero about 4 minutes after a
+        # cold start, so with the default it never fired, generations piled up
+        # (about 4,900 by 2026-12) and every boot made about 9,800 ListBlobs
+        # calls. Keep it well under the shortest instance life.
+        retention-check-interval: 2m
         # Hourly snapshots: the app scales to zero, so every cold start is a
         # restore, and restore time grows with the WAL since the last snapshot.
         snapshot-interval: 1h
@@ -41,5 +46,6 @@ dbs:
         bucket: ${AZURE_BLOB_CONTAINER}
         path: marketplace.db
         retention: 24h
+        retention-check-interval: 2m
         snapshot-interval: 1h
         sync-interval: 1s
